@@ -36,7 +36,7 @@ public class BookSteps{
 
     private BooksResponse booksResponse;
 
-    //CT001
+    //CT004
     @When("os livros disponiveis sao consultados")
     public void osLivrosDisponiveisSaoConsultados() {
         booksResponse = bookClient.getBooks();
@@ -48,7 +48,7 @@ public class BookSteps{
         assertFalse(booksResponse.getBooks().isEmpty());
     }
 
-    //CT002
+    //CT005
     @Given("que o usuario esta autenticado")
     public void queOUsuarioEstaAutenticado() {
         CreateUserRequest createUserRequest = new CreateUserRequest("sergio" + System.currentTimeMillis(),"Teste@123");
@@ -79,7 +79,7 @@ public class BookSteps{
         assertEquals(2, userDetails.getBooks().size());
     }
 
-    //CT003
+    //CT006
     @Given("que o usuario possui livros reservados")
     public void queOUsuarioPossuiLivrosReservados() {
         CreateUserRequest createUserRequest = new CreateUserRequest("sergio" + System.currentTimeMillis(),"Teste@123");
